@@ -1,7 +1,131 @@
 {
-  "updatedAt": "2026-12-06T14:14:07.065Z",
+  "updatedAt": "2026-12-07T16:43:34.667Z",
   "source": "wishlist-scraper",
   "products": [
+    {
+      "id": "B07HJJ11RM",
+      "title": "Bandai Hobby- Bulma Variable Nº19 Motorcycle Model Kit 16 cm Dragon Ball Figure-Rise Mechanics (BDHDB553355)",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/41dOlCLpnJL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B07HJJ11RM",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B0DP3SMCS4",
+      "title": "TAMASHII Nations - Dragon Ball - Figura Coleccionable de Son Goku y Bulma FiguartsZero",
+      "price": 73.77,
+      "imageUrl": "https://m.media-amazon.com/images/I/41NfbUAiG+L._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0DP3SMCS4",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B0D6Q5Q11R",
+      "title": "Banpresto, Ichibansho Figura de Acción Lunch Dragon Ball (Snap Collection) 14 cm, Multicolor IS66999, Figura Coleccionable, Optima para los Fanaticos del Anime",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/41iQJhk0mCL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0D6Q5Q11R",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B082V4XTV9",
+      "title": "Banpresto Figura de Acción - Dragon Ball Glitter & Glamours - Lunchi (Ver. A)",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/31M5pwAri4L._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B082V4XTV9",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B08W3P1SFV",
+      "title": "SD Toys - Figura Coleccionable Tiburón sobre Podio de Exposición Jaws, 17 x 27 x 10 cm",
+      "price": 37.49,
+      "imageUrl": "https://m.media-amazon.com/images/I/41UBqqGMmFL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B08W3P1SFV",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B0FRK288QK",
+      "title": "Masters of the Universe Origins y ThunderCats Figura Panthro | MOTU y TC, escala de 14 cm, juguete crossover de los 80 con armadura extraíble, maza, hacha y tarjeta de coleccionista, JMJ20",
+      "price": 10.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/51gvfhPh+iL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0FRK288QK",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo",
+      "oldPrice": 17.51
+    },
+    {
+      "id": "B0CP337PRP",
+      "title": "Masters of the Universe MOTU Turtles of Grayskull Teela, Figura de acción con accesorios de batalla, inspirado en las Tortugas Ninja, juguete regalo para niños y niñas +6 años, HTH15",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo",
+      "price": 18,
+      "imageUrl": "https://m.media-amazon.com/images/I/41IbpDbExnL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0CP337PRP"
+    },
+    {
+      "id": "B0FRK1934Q",
+      "title": "Masters of the Universe Origins y ThunderCats Figura Lion-O | MOTU y TC, escala de 14 cm, juguete crossover de los 80 con armadura extraíble, piezas intercambiables y accesorios, JMJ18",
+      "price": 17.4,
+      "imageUrl": "https://m.media-amazon.com/images/I/51+Cj+NsFpL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0FRK1934Q",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo",
+      "oldPrice": 17.69
+    },
+    {
+      "id": "B082FRKNSG",
+      "title": "POP Funko Movies: Back to The Future - Marty Mcfly in Puffy Vest | Merchandising Oficial de Comedy - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños",
+      "price": 13.59,
+      "imageUrl": "https://m.media-amazon.com/images/I/51n+hUwoNsL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B082FRKNSG",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo",
+      "oldPrice": 16.99
+    },
+    {
+      "id": "B0FH7NYRR3",
+      "title": "Transformers Studio Series, Transformers: Devastation, Bumblebee, Figura Convertible Deluxe Class de 10,5 cm, Robots de Juguete, A Partir de 8 años",
+      "price": 29.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/41u4cbCD+vL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0FH7NYRR3",
+      "category": "figuras",
+      "platformFamily": "multi",
+      "generation": null,
+      "platformLabel": "Multi",
+      "condition": "nuevo",
+      "oldPrice": 29.99
+    },
     {
       "id": "B09JWGL9WT",
       "title": "Agarralo Como Puedas 1 + 2 + 3 (Pack 3 peliculas)",
@@ -70,10 +194,10 @@
       "generation": null,
       "platformLabel": "Multi",
       "condition": "nuevo",
-      "price": 13.4,
+      "price": 13.39,
       "imageUrl": "https://m.media-amazon.com/images/I/51zsXSbaLuL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B00FCH1G18",
-      "oldPrice": 14.21
+      "oldPrice": 13.4
     },
     {
       "id": "B0CXZ3HFDV",
@@ -126,63 +250,66 @@
     {
       "id": "B0F7XT4SBD",
       "title": "Street Fighter 6 Years 1-2 Fighters Edition (PlayStation 4)",
-      "price": 50.19,
+      "price": 61.82,
       "imageUrl": "https://m.media-amazon.com/images/I/51xb0pwHCHL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0F7XT4SBD",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps4",
       "platformLabel": "PS4",
-      "condition": "nuevo",
-      "oldPrice": 61.82
+      "condition": "nuevo"
     },
     {
       "id": "B0DL6GXHST",
       "title": "Atomfall (PlayStation 4)",
-      "price": 48.21,
+      "price": 39.84,
       "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0DL6GXHST",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps4",
       "platformLabel": "PS4",
-      "condition": "nuevo"
+      "condition": "nuevo",
+      "oldPrice": 48.21
     },
     {
       "id": "B0GSBXLXD3",
       "title": "Terminator 2D: NO FATE (PS4)",
-      "price": 41.99,
+      "price": 34.7,
       "imageUrl": "https://m.media-amazon.com/images/I/51t7eL4fVEL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0GSBXLXD3",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps4",
       "platformLabel": "PS4",
-      "condition": "nuevo"
+      "condition": "nuevo",
+      "oldPrice": 41.99
     },
     {
       "id": "B00V374RPI",
       "title": "Onechanbara Z2: Chaos [Importación Inglesa]",
-      "price": 43.15,
+      "price": 35.66,
       "imageUrl": "https://m.media-amazon.com/images/I/51EjodBAD1L._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B00V374RPI",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps4",
       "platformLabel": "PS4",
-      "condition": "nuevo"
+      "condition": "nuevo",
+      "oldPrice": 43.15
     },
     {
       "id": "B0B3SSM6T6",
       "title": "Bloodrayne 2: Revamped (Limited Run #433) (Import)",
-      "price": 72.51,
+      "price": 71.86,
       "imageUrl": "https://m.media-amazon.com/images/I/41kUGSVt1BL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0B3SSM6T6",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps4",
       "platformLabel": "PS4",
-      "condition": "nuevo"
+      "condition": "nuevo",
+      "oldPrice": 72.51
     },
     {
       "id": "B073ZTH4MN",
@@ -204,7 +331,7 @@
       "generation": "ps4",
       "platformLabel": "PS4",
       "condition": "nuevo",
-      "price": 39.99,
+      "price": 0,
       "imageUrl": "https://m.media-amazon.com/images/I/31G3nMok6zL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B07N87ZP63",
       "oldPrice": 45.95
@@ -217,10 +344,9 @@
       "generation": "ps4",
       "platformLabel": "PS4",
       "condition": "nuevo",
-      "price": 23.82,
+      "price": 28.08,
       "imageUrl": "https://m.media-amazon.com/images/I/51VD+3A5ZdL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0BWRRLJRP",
-      "oldPrice": 28.08
+      "amazonUrl": "https://www.amazon.es/dp/B0BWRRLJRP"
     },
     {
       "id": "B0DSPWX72V",
@@ -243,7 +369,7 @@
       "generation": "ps4",
       "platformLabel": "PS4",
       "condition": "nuevo",
-      "price": 39.99,
+      "price": 0,
       "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0DM68QC68",
       "oldPrice": 51.28
@@ -311,7 +437,7 @@
     {
       "id": "B0H3W5V1TN",
       "title": "CONTROL Resonant - PS5 (Exclusiva Amazon)",
-      "price": 52.37,
+      "price": 53.22,
       "imageUrl": "https://m.media-amazon.com/images/I/41buxzv0fCL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0H3W5V1TN",
       "category": "videojuegos",
@@ -335,14 +461,15 @@
     {
       "id": "B0CNS4MB7R",
       "title": "Cyberpunk 2077 Ultimate Edition",
-      "price": 33.99,
+      "price": 33.9,
       "imageUrl": "https://m.media-amazon.com/images/I/51qvZ8a0riL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0CNS4MB7R",
       "category": "videojuegos",
       "platformFamily": "playstation",
       "generation": "ps5",
       "platformLabel": "PS5",
-      "condition": "nuevo"
+      "condition": "nuevo",
+      "oldPrice": 33.99
     },
     {
       "id": "B0CMHKNK31",
@@ -359,7 +486,7 @@
     {
       "id": "B0GY49HPXH",
       "title": "Beast of Reincarnation PS5",
-      "price": 48.89,
+      "price": 48.99,
       "imageUrl": "https://m.media-amazon.com/images/I/510s5+2u1DL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0GY49HPXH",
       "category": "videojuegos",
@@ -616,82 +743,6 @@
       "price": 0,
       "imageUrl": "https://m.media-amazon.com/images/I/41lMAnIe44L._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0CC23JJYF"
-    },
-    {
-      "id": "B08W3P1SFV",
-      "title": "SD Toys - Figura Coleccionable Tiburón sobre Podio de Exposición Jaws, 17 x 27 x 10 cm",
-      "price": 37.49,
-      "imageUrl": "https://m.media-amazon.com/images/I/41UBqqGMmFL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B08W3P1SFV",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo"
-    },
-    {
-      "id": "B0FRK288QK",
-      "title": "Masters of the Universe Origins y ThunderCats Figura Panthro | MOTU y TC, escala de 14 cm, juguete crossover de los 80 con armadura extraíble, maza, hacha y tarjeta de coleccionista, JMJ20",
-      "price": 17.51,
-      "imageUrl": "https://m.media-amazon.com/images/I/51gvfhPh+iL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0FRK288QK",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo",
-      "oldPrice": 17.82
-    },
-    {
-      "id": "B0CP337PRP",
-      "title": "Masters of the Universe MOTU Turtles of Grayskull Teela, Figura de acción con accesorios de batalla, inspirado en las Tortugas Ninja, juguete regalo para niños y niñas +6 años, HTH15",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo",
-      "price": 18,
-      "imageUrl": "https://m.media-amazon.com/images/I/41IbpDbExnL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0CP337PRP"
-    },
-    {
-      "id": "B0FRK1934Q",
-      "title": "Masters of the Universe Origins y Thundercats Figura Lion-O | MOTU y TC, escala de 14 cm, juguete crossover de los 80 con armadura extraíble, piezas intercambiables y accesorios, JMJ18",
-      "price": 17.4,
-      "imageUrl": "https://m.media-amazon.com/images/I/51+Cj+NsFpL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0FRK1934Q",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo",
-      "oldPrice": 17.69
-    },
-    {
-      "id": "B082FRKNSG",
-      "title": "POP Funko Movies: Back to The Future - Marty Mcfly in Puffy Vest | Merchandising Oficial de Comedy - Figura de Vinilo Coleccionable para Decoración - Regalo Friki de Cumpleaños",
-      "price": 13.59,
-      "imageUrl": "https://m.media-amazon.com/images/I/51n+hUwoNsL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B082FRKNSG",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo",
-      "oldPrice": 16.99
-    },
-    {
-      "id": "B0FH7NYRR3",
-      "title": "Transformers Studio Series, Transformers: Devastation, Bumblebee, Figura Convertible Deluxe Class de 10,5 cm, Robots de Juguete, A Partir de 8 años",
-      "price": 29.99,
-      "imageUrl": "https://m.media-amazon.com/images/I/41u4cbCD+vL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0FH7NYRR3",
-      "category": "figuras",
-      "platformFamily": "multi",
-      "generation": null,
-      "platformLabel": "Multi",
-      "condition": "nuevo",
-      "oldPrice": 29.99
     },
     {
       "id": "B09B2V7M8Q",
