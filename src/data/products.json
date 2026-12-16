@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:02:59.150Z",
+  "updatedAt": "2026-12-16T00:56:56.123Z",
   "source": "wishlist-scraper",
   "products": [
     {
@@ -10,7 +10,7 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 0,
+      "price": 74.9,
       "imageUrl": "https://m.media-amazon.com/images/I/51ryPtK4QEL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0DBLPWDLW",
       "oldPrice": 74.9
@@ -23,10 +23,9 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 49.75,
+      "price": 60.2,
       "imageUrl": "https://m.media-amazon.com/images/I/31wCLtd055L._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0F24M5Z3D",
-      "oldPrice": 60.2
+      "amazonUrl": "https://www.amazon.es/dp/B0F24M5Z3D"
     },
     {
       "id": "B0DTHVS5L7",
@@ -36,10 +35,9 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 24.45,
+      "price": 31.9,
       "imageUrl": "https://m.media-amazon.com/images/I/41TwaktMY3L._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0DTHVS5L7",
-      "oldPrice": 31.9
+      "amazonUrl": "https://www.amazon.es/dp/B0DTHVS5L7"
     },
     {
       "id": "B0F24LGFBT",
@@ -49,10 +47,9 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 26.52,
+      "price": 32.83,
       "imageUrl": "https://m.media-amazon.com/images/I/4141PbMSrxL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0F24LGFBT",
-      "oldPrice": 32.83
+      "amazonUrl": "https://www.amazon.es/dp/B0F24LGFBT"
     },
     {
       "id": "B0GQ58D1ZF",
@@ -62,10 +59,9 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 45.45,
+      "price": 54.99,
       "imageUrl": "https://m.media-amazon.com/images/I/419vGoZokzL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0GQ58D1ZF",
-      "oldPrice": 54.99
+      "amazonUrl": "https://www.amazon.es/dp/B0GQ58D1ZF"
     },
     {
       "id": "B0G1YZ2679",
@@ -88,10 +84,9 @@
       "generation": "evercade-handheld",
       "platformLabel": "Evercade",
       "condition": "nuevo",
-      "price": 24.36,
+      "price": 29.48,
       "imageUrl": "https://m.media-amazon.com/images/I/41aC-LDWD4L._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0G1YXRCXX",
-      "oldPrice": 29.48
+      "amazonUrl": "https://www.amazon.es/dp/B0G1YXRCXX"
     },
     {
       "id": "B0CHS8BXXK",
@@ -129,6 +124,133 @@
       "price": 0,
       "imageUrl": "https://m.media-amazon.com/images/I/41lMAnIe44L._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B0CC23JJYF"
+    },
+    {
+      "id": "B0F7XT4SBD",
+      "title": "Street Fighter 6 Years 1-2 Fighters Edition (PlayStation 4)",
+      "price": 61.89,
+      "imageUrl": "https://m.media-amazon.com/images/I/51xb0pwHCHL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0F7XT4SBD",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo"
+    },
+    {
+      "id": "B0DL6GXHST",
+      "title": "Atomfall (PlayStation 4)",
+      "price": 39.84,
+      "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0DL6GXHST",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "oldPrice": 48.21
+    },
+    {
+      "id": "B0GSBXLXD3",
+      "title": "Terminator 2D: NO FATE (PS4)",
+      "price": 28.62,
+      "imageUrl": "https://m.media-amazon.com/images/I/51t7eL4fVEL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0GSBXLXD3",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "oldPrice": 39.99
+    },
+    {
+      "id": "B00V374RPI",
+      "title": "Onechanbara Z2: Chaos [Importación Inglesa]",
+      "price": 35.56,
+      "imageUrl": "https://m.media-amazon.com/images/I/51EjodBAD1L._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B00V374RPI",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "oldPrice": 35.61
+    },
+    {
+      "id": "B0B3SSM6T6",
+      "title": "Bloodrayne 2: Revamped (Limited Run #433) (Import)",
+      "price": 71.86,
+      "imageUrl": "https://m.media-amazon.com/images/I/41kUGSVt1BL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0B3SSM6T6",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "oldPrice": 72.55
+    },
+    {
+      "id": "B073ZTH4MN",
+      "title": "Velocity 2X Critical Mass Edition Ps Vita Game (#)",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/51GJnJ4DaOL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B073ZTH4MN"
+    },
+    {
+      "id": "B07N87ZP63",
+      "title": "KROM Kumite -NXKROMKMT- Gamepad Arcade Multiplataforma, Fighting Stick, Joystick, modos D-Pad o X/Y input, compatible PC, PS3, PS4 y XBOX One",
+      "category": "accesorios",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/31G3nMok6zL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B07N87ZP63",
+      "oldPrice": 45.95
+    },
+    {
+      "id": "B0BWRRLJRP",
+      "title": "UFO ROBOT GRENDIZER - Standard - PlayStation 4",
+      "category": "accesorios",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "price": 28.08,
+      "imageUrl": "https://m.media-amazon.com/images/I/51VD+3A5ZdL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0BWRRLJRP"
+    },
+    {
+      "id": "B0DSPWX72V",
+      "title": "Five Nights at Freddy's - Into the Pit - PS4",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/41e-SpBStCL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0DSPWX72V",
+      "oldPrice": 19.99
+    },
+    {
+      "id": "B0DM68QC68",
+      "title": "Atomfall Jeu PS4",
+      "category": "videojuegos",
+      "platformFamily": "playstation",
+      "generation": "ps4",
+      "platformLabel": "PS4",
+      "condition": "nuevo",
+      "price": 0,
+      "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
+      "amazonUrl": "https://www.amazon.es/dp/B0DM68QC68",
+      "oldPrice": 51.28
     },
     {
       "id": "B0GYG98H2N",
@@ -379,134 +501,6 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51nAhrWn4JL._SL300_.jpg",
       "amazonUrl": "https://www.amazon.es/dp/B01JBFRQM4",
       "oldPrice": 13.19
-    },
-    {
-      "id": "B0F7XT4SBD",
-      "title": "Street Fighter 6 Years 1-2 Fighters Edition (PlayStation 4)",
-      "price": 61.89,
-      "imageUrl": "https://m.media-amazon.com/images/I/51xb0pwHCHL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0F7XT4SBD",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo"
-    },
-    {
-      "id": "B0DL6GXHST",
-      "title": "Atomfall (PlayStation 4)",
-      "price": 39.84,
-      "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0DL6GXHST",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "oldPrice": 48.21
-    },
-    {
-      "id": "B0GSBXLXD3",
-      "title": "Terminator 2D: NO FATE (PS4)",
-      "price": 22.23,
-      "imageUrl": "https://m.media-amazon.com/images/I/51t7eL4fVEL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0GSBXLXD3",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "oldPrice": 39.99
-    },
-    {
-      "id": "B00V374RPI",
-      "title": "Onechanbara Z2: Chaos [Importación Inglesa]",
-      "price": 35.61,
-      "imageUrl": "https://m.media-amazon.com/images/I/51EjodBAD1L._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B00V374RPI",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "oldPrice": 43.02
-    },
-    {
-      "id": "B0B3SSM6T6",
-      "title": "Bloodrayne 2: Revamped (Limited Run #433) (Import)",
-      "price": 71.86,
-      "imageUrl": "https://m.media-amazon.com/images/I/41kUGSVt1BL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0B3SSM6T6",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "oldPrice": 72.55
-    },
-    {
-      "id": "B073ZTH4MN",
-      "title": "Velocity 2X Critical Mass Edition Ps Vita Game (#)",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "price": 0,
-      "imageUrl": "https://m.media-amazon.com/images/I/51GJnJ4DaOL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B073ZTH4MN"
-    },
-    {
-      "id": "B07N87ZP63",
-      "title": "KROM Kumite -NXKROMKMT- Gamepad Arcade Multiplataforma, Fighting Stick, Joystick, modos D-Pad o X/Y input, compatible PC, PS3, PS4 y XBOX One",
-      "category": "accesorios",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "price": 0,
-      "imageUrl": "https://m.media-amazon.com/images/I/31G3nMok6zL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B07N87ZP63",
-      "oldPrice": 45.95
-    },
-    {
-      "id": "B0BWRRLJRP",
-      "title": "UFO ROBOT GRENDIZER - Standard - PlayStation 4",
-      "category": "accesorios",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "price": 25.92,
-      "imageUrl": "https://m.media-amazon.com/images/I/51VD+3A5ZdL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0BWRRLJRP",
-      "oldPrice": 28.08
-    },
-    {
-      "id": "B0DSPWX72V",
-      "title": "Five Nights at Freddy's - Into the Pit - PS4",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "price": 0,
-      "imageUrl": "https://m.media-amazon.com/images/I/41e-SpBStCL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0DSPWX72V",
-      "oldPrice": 19.99
-    },
-    {
-      "id": "B0DM68QC68",
-      "title": "Atomfall Jeu PS4",
-      "category": "videojuegos",
-      "platformFamily": "playstation",
-      "generation": "ps4",
-      "platformLabel": "PS4",
-      "condition": "nuevo",
-      "price": 0,
-      "imageUrl": "https://m.media-amazon.com/images/I/51-vko2VPuL._SL300_.jpg",
-      "amazonUrl": "https://www.amazon.es/dp/B0DM68QC68",
-      "oldPrice": 51.28
     },
     {
       "id": "B09B9PMN4X",
